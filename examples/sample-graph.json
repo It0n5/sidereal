@@ -1,0 +1,686 @@
+{
+ "name": "Sample: one question through an assistant",
+ "collections": [
+  {
+   "id": "memory",
+   "name": "Memory",
+   "color": "#86cddc"
+  },
+  {
+   "id": "reasoning",
+   "name": "Reasoning",
+   "color": "#bca9e5"
+  },
+  {
+   "id": "tools",
+   "name": "Tools",
+   "color": "#d7bd8e"
+  }
+ ],
+ "nodes": [
+  {
+   "id": "memory-1",
+   "label": "Session notes",
+   "collection": "memory",
+   "type": "document",
+   "x": 221.7,
+   "y": -135.9,
+   "z": -150.0,
+   "activation": 0.25,
+   "embedding": [
+    0.9,
+    0.4,
+    0.05,
+    0.05,
+    0.05,
+    0.05,
+    0.0,
+    0.2
+   ],
+   "text": "Example record \"Session notes\" in the Memory collection.",
+   "metadata": {
+    "source": "sample-graph.json",
+    "confidence": 0.5,
+    "created": "2026-01-10T09:00:00Z"
+   }
+  },
+  {
+   "id": "memory-2",
+   "label": "User preferences",
+   "collection": "memory",
+   "type": "document",
+   "x": 312.2,
+   "y": -106.9,
+   "z": -90.0,
+   "activation": 0.37,
+   "embedding": [
+    0.9,
+    0.45,
+    0.05,
+    0.05,
+    0.05,
+    0.05,
+    0.1,
+    0.2
+   ],
+   "text": "Example record \"User preferences\" in the Memory collection.",
+   "metadata": {
+    "source": "sample-graph.json",
+    "confidence": 0.58,
+    "created": "2026-01-11T09:00:00Z"
+   }
+  },
+  {
+   "id": "memory-3",
+   "label": "Project brief",
+   "collection": "memory",
+   "type": "document",
+   "x": 397.6,
+   "y": -43.9,
+   "z": -30.0,
+   "activation": 0.49,
+   "embedding": [
+    0.9,
+    0.5,
+    0.05,
+    0.05,
+    0.05,
+    0.05,
+    0.2,
+    0.2
+   ],
+   "text": "Example record \"Project brief\" in the Memory collection.",
+   "metadata": {
+    "source": "sample-graph.json",
+    "confidence": 0.66,
+    "created": "2026-01-12T09:00:00Z"
+   }
+  },
+  {
+   "id": "memory-4",
+   "label": "Meeting transcript",
+   "collection": "memory",
+   "type": "document",
+   "x": 258.4,
+   "y": 28.5,
+   "z": 30.0,
+   "activation": 0.61,
+   "embedding": [
+    0.9,
+    0.55,
+    0.05,
+    0.05,
+    0.05,
+    0.05,
+    0.3,
+    0.2
+   ],
+   "text": "Example record \"Meeting transcript\" in the Memory collection.",
+   "metadata": {
+    "source": "sample-graph.json",
+    "confidence": 0.74,
+    "created": "2026-01-13T09:00:00Z"
+   }
+  },
+  {
+   "id": "memory-5",
+   "label": "Glossary",
+   "collection": "memory",
+   "type": "document",
+   "x": 312.2,
+   "y": 106.9,
+   "z": 90.0,
+   "activation": 0.73,
+   "embedding": [
+    0.9,
+    0.6,
+    0.05,
+    0.05,
+    0.05,
+    0.05,
+    0.4,
+    0.2
+   ],
+   "text": "Example record \"Glossary\" in the Memory collection.",
+   "metadata": {
+    "source": "sample-graph.json",
+    "confidence": 0.82,
+    "created": "2026-01-14T09:00:00Z"
+   }
+  },
+  {
+   "id": "memory-6",
+   "label": "Style guide",
+   "collection": "memory",
+   "type": "document",
+   "x": 341.0,
+   "y": 209.1,
+   "z": 150.0,
+   "activation": 0.85,
+   "embedding": [
+    0.9,
+    0.65,
+    0.05,
+    0.05,
+    0.05,
+    0.05,
+    0.5,
+    0.2
+   ],
+   "text": "Example record \"Style guide\" in the Memory collection.",
+   "metadata": {
+    "source": "sample-graph.json",
+    "confidence": 0.9,
+    "created": "2026-01-15T09:00:00Z"
+   }
+  },
+  {
+   "id": "reasoning-1",
+   "label": "Clarify the goal",
+   "collection": "reasoning",
+   "type": "concept",
+   "x": 6.9,
+   "y": 259.9,
+   "z": -150.0,
+   "activation": 0.25,
+   "embedding": [
+    0.05,
+    0.05,
+    0.9,
+    0.4,
+    0.05,
+    0.05,
+    0.0,
+    0.2
+   ],
+   "text": "Example record \"Clarify the goal\" in the Reasoning collection.",
+   "metadata": {
+    "source": "sample-graph.json",
+    "confidence": 0.5,
+    "created": "2026-01-16T09:00:00Z"
+   }
+  },
+  {
+   "id": "reasoning-2",
+   "label": "Break into steps",
+   "collection": "reasoning",
+   "type": "concept",
+   "x": -63.5,
+   "y": 323.8,
+   "z": -90.0,
+   "activation": 0.37,
+   "embedding": [
+    0.05,
+    0.05,
+    0.9,
+    0.45,
+    0.05,
+    0.05,
+    0.1,
+    0.2
+   ],
+   "text": "Example record \"Break into steps\" in the Reasoning collection.",
+   "metadata": {
+    "source": "sample-graph.json",
+    "confidence": 0.58,
+    "created": "2026-01-17T09:00:00Z"
+   }
+  },
+  {
+   "id": "reasoning-3",
+   "label": "Check constraints",
+   "collection": "reasoning",
+   "type": "concept",
+   "x": -160.8,
+   "y": 366.3,
+   "z": -30.0,
+   "activation": 0.49,
+   "embedding": [
+    0.05,
+    0.05,
+    0.9,
+    0.5,
+    0.05,
+    0.05,
+    0.2,
+    0.2
+   ],
+   "text": "Example record \"Check constraints\" in the Reasoning collection.",
+   "metadata": {
+    "source": "sample-graph.json",
+    "confidence": 0.66,
+    "created": "2026-01-18T09:00:00Z"
+   }
+  },
+  {
+   "id": "reasoning-4",
+   "label": "Compare options",
+   "collection": "reasoning",
+   "type": "concept",
+   "x": -153.9,
+   "y": 209.5,
+   "z": 30.0,
+   "activation": 0.61,
+   "embedding": [
+    0.05,
+    0.05,
+    0.9,
+    0.55,
+    0.05,
+    0.05,
+    0.3,
+    0.2
+   ],
+   "text": "Example record \"Compare options\" in the Reasoning collection.",
+   "metadata": {
+    "source": "sample-graph.json",
+    "confidence": 0.74,
+    "created": "2026-01-19T09:00:00Z"
+   }
+  },
+  {
+   "id": "reasoning-5",
+   "label": "Draft answer",
+   "collection": "reasoning",
+   "type": "concept",
+   "x": -248.7,
+   "y": 216.9,
+   "z": 90.0,
+   "activation": 0.73,
+   "embedding": [
+    0.05,
+    0.05,
+    0.9,
+    0.6,
+    0.05,
+    0.05,
+    0.4,
+    0.2
+   ],
+   "text": "Example record \"Draft answer\" in the Reasoning collection.",
+   "metadata": {
+    "source": "sample-graph.json",
+    "confidence": 0.82,
+    "created": "2026-01-20T09:00:00Z"
+   }
+  },
+  {
+   "id": "reasoning-6",
+   "label": "Self-review",
+   "collection": "reasoning",
+   "type": "concept",
+   "x": -351.6,
+   "y": 190.8,
+   "z": 150.0,
+   "activation": 0.85,
+   "embedding": [
+    0.05,
+    0.05,
+    0.9,
+    0.65,
+    0.05,
+    0.05,
+    0.5,
+    0.2
+   ],
+   "text": "Example record \"Self-review\" in the Reasoning collection.",
+   "metadata": {
+    "source": "sample-graph.json",
+    "confidence": 0.9,
+    "created": "2026-01-21T09:00:00Z"
+   }
+  },
+  {
+   "id": "tools-1",
+   "label": "Web search",
+   "collection": "tools",
+   "type": "planet",
+   "x": -228.5,
+   "y": -124.0,
+   "z": -150.0,
+   "activation": 0.25,
+   "embedding": [
+    0.05,
+    0.05,
+    0.05,
+    0.05,
+    0.9,
+    0.4,
+    0.0,
+    0.2
+   ],
+   "text": "Example record \"Web search\" in the Tools collection.",
+   "metadata": {
+    "source": "sample-graph.json",
+    "confidence": 0.5,
+    "created": "2026-01-22T09:00:00Z"
+   }
+  },
+  {
+   "id": "tools-2",
+   "label": "Calculator",
+   "collection": "tools",
+   "type": "planet",
+   "x": -248.7,
+   "y": -216.9,
+   "z": -90.0,
+   "activation": 0.37,
+   "embedding": [
+    0.05,
+    0.05,
+    0.05,
+    0.05,
+    0.9,
+    0.45,
+    0.1,
+    0.2
+   ],
+   "text": "Example record \"Calculator\" in the Tools collection.",
+   "metadata": {
+    "source": "sample-graph.json",
+    "confidence": 0.58,
+    "created": "2026-01-23T09:00:00Z"
+   }
+  },
+  {
+   "id": "tools-3",
+   "label": "Code runner",
+   "collection": "tools",
+   "type": "planet",
+   "x": -236.8,
+   "y": -322.4,
+   "z": -30.0,
+   "activation": 0.49,
+   "embedding": [
+    0.05,
+    0.05,
+    0.05,
+    0.05,
+    0.9,
+    0.5,
+    0.2,
+    0.2
+   ],
+   "text": "Example record \"Code runner\" in the Tools collection.",
+   "metadata": {
+    "source": "sample-graph.json",
+    "confidence": 0.66,
+    "created": "2026-01-24T09:00:00Z"
+   }
+  },
+  {
+   "id": "tools-4",
+   "label": "File reader",
+   "collection": "tools",
+   "type": "planet",
+   "x": -104.5,
+   "y": -238.1,
+   "z": 30.0,
+   "activation": 0.61,
+   "embedding": [
+    0.05,
+    0.05,
+    0.05,
+    0.05,
+    0.9,
+    0.55,
+    0.3,
+    0.2
+   ],
+   "text": "Example record \"File reader\" in the Tools collection.",
+   "metadata": {
+    "source": "sample-graph.json",
+    "confidence": 0.74,
+    "created": "2026-01-25T09:00:00Z"
+   }
+  },
+  {
+   "id": "tools-5",
+   "label": "Calendar lookup",
+   "collection": "tools",
+   "type": "planet",
+   "x": -63.5,
+   "y": -323.8,
+   "z": 90.0,
+   "activation": 0.73,
+   "embedding": [
+    0.05,
+    0.05,
+    0.05,
+    0.05,
+    0.9,
+    0.6,
+    0.4,
+    0.2
+   ],
+   "text": "Example record \"Calendar lookup\" in the Tools collection.",
+   "metadata": {
+    "source": "sample-graph.json",
+    "confidence": 0.82,
+    "created": "2026-01-26T09:00:00Z"
+   }
+  },
+  {
+   "id": "tools-6",
+   "label": "Send summary",
+   "collection": "tools",
+   "type": "planet",
+   "x": 10.6,
+   "y": -399.9,
+   "z": 150.0,
+   "activation": 0.85,
+   "embedding": [
+    0.05,
+    0.05,
+    0.05,
+    0.05,
+    0.9,
+    0.65,
+    0.5,
+    0.2
+   ],
+   "text": "Example record \"Send summary\" in the Tools collection.",
+   "metadata": {
+    "source": "sample-graph.json",
+    "confidence": 0.9,
+    "created": "2026-01-27T09:00:00Z"
+   }
+  },
+  {
+   "id": "core",
+   "label": "Task: answer the question",
+   "collection": "reasoning",
+   "type": "hub",
+   "x": 0,
+   "y": 0,
+   "z": 0,
+   "activation": 0.9,
+   "embedding": [
+    0.3,
+    0.3,
+    0.6,
+    0.5,
+    0.3,
+    0.3,
+    0.3,
+    0.2
+   ],
+   "text": "Central record that the other records relate to.",
+   "metadata": {
+    "source": "sample-graph.json",
+    "confidence": 0.95,
+    "created": "2026-01-09T09:00:00Z"
+   }
+  }
+ ],
+ "edges": [
+  {
+   "id": "core__reasoning-1",
+   "source": "core",
+   "target": "reasoning-1",
+   "label": "starts",
+   "weight": 0.9,
+   "directed": true
+  },
+  {
+   "id": "reasoning-1__reasoning-2",
+   "source": "reasoning-1",
+   "target": "reasoning-2",
+   "label": "then",
+   "weight": 0.8,
+   "directed": true
+  },
+  {
+   "id": "reasoning-2__reasoning-3",
+   "source": "reasoning-2",
+   "target": "reasoning-3",
+   "label": "then",
+   "weight": 0.8,
+   "directed": true
+  },
+  {
+   "id": "reasoning-3__reasoning-4",
+   "source": "reasoning-3",
+   "target": "reasoning-4",
+   "label": "then",
+   "weight": 0.8,
+   "directed": true
+  },
+  {
+   "id": "reasoning-4__reasoning-5",
+   "source": "reasoning-4",
+   "target": "reasoning-5",
+   "label": "then",
+   "weight": 0.8,
+   "directed": true
+  },
+  {
+   "id": "reasoning-5__reasoning-6",
+   "source": "reasoning-5",
+   "target": "reasoning-6",
+   "label": "then",
+   "weight": 0.8,
+   "directed": true
+  },
+  {
+   "id": "memory-3__reasoning-1",
+   "source": "memory-3",
+   "target": "reasoning-1",
+   "label": "informs",
+   "weight": 0.85,
+   "directed": true
+  },
+  {
+   "id": "memory-1__reasoning-2",
+   "source": "memory-1",
+   "target": "reasoning-2",
+   "label": "informs",
+   "weight": 0.6,
+   "directed": true
+  },
+  {
+   "id": "memory-2__reasoning-3",
+   "source": "memory-2",
+   "target": "reasoning-3",
+   "label": "constrains",
+   "weight": 0.7,
+   "directed": true
+  },
+  {
+   "id": "memory-6__reasoning-5",
+   "source": "memory-6",
+   "target": "reasoning-5",
+   "label": "shapes",
+   "weight": 0.65,
+   "directed": true
+  },
+  {
+   "id": "memory-5__reasoning-4",
+   "source": "memory-5",
+   "target": "reasoning-4",
+   "label": "defines terms for",
+   "weight": 0.5,
+   "directed": true
+  },
+  {
+   "id": "memory-4__memory-1",
+   "source": "memory-4",
+   "target": "memory-1",
+   "label": "summarised in",
+   "weight": 0.55,
+   "directed": true
+  },
+  {
+   "id": "reasoning-2__tools-1",
+   "source": "reasoning-2",
+   "target": "tools-1",
+   "label": "calls",
+   "weight": 0.75,
+   "directed": true
+  },
+  {
+   "id": "reasoning-3__tools-2",
+   "source": "reasoning-3",
+   "target": "tools-2",
+   "label": "calls",
+   "weight": 0.6,
+   "directed": true
+  },
+  {
+   "id": "reasoning-4__tools-3",
+   "source": "reasoning-4",
+   "target": "tools-3",
+   "label": "calls",
+   "weight": 0.7,
+   "directed": true
+  },
+  {
+   "id": "tools-1__reasoning-4",
+   "source": "tools-1",
+   "target": "reasoning-4",
+   "label": "returns to",
+   "weight": 0.7,
+   "directed": true
+  },
+  {
+   "id": "tools-4__memory-3",
+   "source": "tools-4",
+   "target": "memory-3",
+   "label": "reads",
+   "weight": 0.6,
+   "directed": true
+  },
+  {
+   "id": "reasoning-2__tools-4",
+   "source": "reasoning-2",
+   "target": "tools-4",
+   "label": "calls",
+   "weight": 0.5,
+   "directed": true
+  },
+  {
+   "id": "tools-5__reasoning-3",
+   "source": "tools-5",
+   "target": "reasoning-3",
+   "label": "returns to",
+   "weight": 0.4,
+   "directed": true
+  },
+  {
+   "id": "reasoning-6__tools-6",
+   "source": "reasoning-6",
+   "target": "tools-6",
+   "label": "calls",
+   "weight": 0.8,
+   "directed": true
+  },
+  {
+   "id": "tools-2__tools-3",
+   "source": "tools-2",
+   "target": "tools-3",
+   "label": "related",
+   "weight": 0.3,
+   "directed": false
+  }
+ ]
+}

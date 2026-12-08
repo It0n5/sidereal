@@ -1,0 +1,93 @@
+{
+ "version": 1,
+ "projection": {
+  "type": "supplied"
+ },
+ "encoding": {
+  "size": "degree",
+  "color": "collection"
+ },
+ "atmosphere": {
+  "theme": "aurora",
+  "bloom": 0.9,
+  "densityClouds": true
+ },
+ "regions": [
+  {
+   "id": "evidence",
+   "label": "Evidence used",
+   "nodeIds": [
+    "memory-1",
+    "memory-2",
+    "memory-3"
+   ],
+   "color": "#86cddc",
+   "description": "Records the reasoning steps read from."
+  },
+  {
+   "id": "tool-calls",
+   "label": "Tool calls",
+   "nodeIds": [
+    "tools-1",
+    "tools-2",
+    "tools-3",
+    "tools-4"
+   ],
+   "color": "#d7bd8e",
+   "description": "Tools called while answering."
+  }
+ ],
+ "annotations": [
+  {
+   "id": "note-brief",
+   "nodeId": "memory-3",
+   "title": "Starting point",
+   "text": "The project brief is the first record read.",
+   "kind": "note"
+  },
+  {
+   "id": "find-compare",
+   "nodeId": "reasoning-4",
+   "title": "Options compared",
+   "text": "Results from search and the code runner meet here.",
+   "kind": "discovery"
+  }
+ ],
+ "streams": [
+  {
+   "id": "planner",
+   "label": "Planner",
+   "color": "#bca9e5",
+   "steps": [
+    "core",
+    "reasoning-1",
+    "reasoning-2",
+    "reasoning-3",
+    "reasoning-4",
+    "reasoning-5",
+    "reasoning-6"
+   ],
+   "progress": 0.6,
+   "status": "active",
+   "source": "reported"
+  },
+  {
+   "id": "retriever",
+   "label": "Retriever",
+   "color": "#86cddc",
+   "steps": [
+    "reasoning-2",
+    "tools-4",
+    "memory-3",
+    "reasoning-1"
+   ],
+   "progress": 1,
+   "status": "complete",
+   "source": "reported"
+  }
+ ],
+ "selection": [
+  "memory-3",
+  "reasoning-4"
+ ]
+}
